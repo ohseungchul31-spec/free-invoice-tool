@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohseungchul31-spec.github.io/ad-policy-preflight/sitemap.xml
