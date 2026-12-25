@@ -1,7 +1,7 @@
 # FabUnroll (팹언롤) — 무료 베타 · 배관·제관 3D → 2D 전개도 웹 앱
 
 무설치·오프라인 단일 HTML 웹 앱. 배관·제관 형상 16종의 3D 미리보기와 2D 전개도, DXF(폴리라인), CSV, 인쇄용 요약을 제공합니다.
-**브라우저에서 바로 열기: https://ohseungchul31-spec.github.io/free-invoice-tool/fabunroll/** (`index.html` 한 파일, 외부 CDN·추적 0건 — 모든 계산은 브라우저 안에서만)
+**브라우저에서 바로 열기: https://ohseungchul31-spec.github.io/fabunroll/** (`index.html` 한 파일, 외부 CDN·추적 0건 — 모든 계산은 브라우저 안에서만)
 
 > **베타 · 근사 전개 형상 포함 · 실물 목업 미검증 · CAD 열기 확인(LibreCAD 2.2.0 · 3종 표본) · CAM 미확인 — 제작 전 100 mm 기준선과 주요 치수를 확인하고, 시험 절단 후 사용하세요.**
 > 오류 제보: **ohseungchul31@gmail.com** · 버전 **FabUnroll v3.3.2** · 오류 제보·문의는 [Issues](../../issues) 또는 위 메일.
